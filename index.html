@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Randevu Defteri - Berber ve kuaför randevu defteri</title>
+<meta name="description" content="Berber ve kuaför randevu defteri: ücretsiz randevu programı, müşteri kartı ve günlük kazanç. Üyelik yok, her şey telefonunda.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0F766E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app" class="app"><p class="loading">Yükleniyor...</p></div>
+<noscript><p class="loading">Bu uygulama çalışmak için JavaScript ister. Tarayıcı ayarından açıp sayfayı yenile.</p></noscript>
+<a id="wa-base" href="https://wa.me/" hidden aria-hidden="true" tabindex="-1">WhatsApp</a>
+<script src="core/id.js"></script>
+<script src="core/money.js"></script>
+<script src="core/dates.js"></script>
+<script src="core/text.js"></script>
+<script src="core/services.js"></script>
+<script src="core/book.js"></script>
+<script src="core/customers.js"></script>
+<script src="core/nudge.js"></script>
+<script src="core/backup.js"></script>
+<script src="core/repo.js"></script>
+<script src="data/memory-store.js"></script>
+<script src="data/idb-store.js"></script>
+<script src="ui/dom.js"></script>
+<script src="ui/backup.js"></script>
+<script src="ui/appointment.js"></script>
+<script src="ui/services.js"></script>
+<script src="ui/customers.js"></script>
+<script src="ui/day.js"></script>
+<script src="ui/week.js"></script>
+<script src="ui/screens.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
